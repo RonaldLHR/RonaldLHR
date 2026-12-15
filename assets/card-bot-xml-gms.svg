@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="Bot-XML-GMS: Downloads XML, SPED files and accounting reports from an ERP on its own, so nobody has to click through it. Layered architecture, selectors in YAML.">
+<defs>
+  <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="250">
+    <stop offset="0" stop-color="#ff3d81"/><stop offset=".5" stop-color="#ff3d81"/><stop offset="1" stop-color="#5cc8f2"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" from="0 240.0 125.0" to="360 240.0 125.0" dur="6s" begin="-1.2s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="bg" cx="1" cy="0" r="1.1"><stop offset="0" stop-color="#ff3d81" stop-opacity=".22"/><stop offset=".6" stop-color="#0f1a33"/><stop offset="1" stop-color="#05070f"/></radialGradient>
+  <clipPath id="c"><rect width="480" height="250" rx="16"/></clipPath>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#5cc8f2" stroke-opacity=".06"/></pattern>
+</defs>
+<style>text{font-family:'Cascadia Mono','JetBrains Mono','Fira Code',Consolas,monospace}.sh{animation:sh 5s ease-in-out infinite;animation-delay:-1.2s}@keyframes sh{0%,60%{transform:translateX(-260px) skewX(-20deg)}100%{transform:translateX(620px) skewX(-20deg)}}.dot{animation:d 2s ease-in-out infinite}@keyframes d{50%{opacity:.3}}</style>
+<g clip-path="url(#c)">
+  <rect width="480" height="250" fill="url(#bg)"/><rect width="480" height="250" fill="url(#grid)"/>
+  <rect class="sh" x="0" y="0" width="160" height="250" fill="url(#shine)"/>
+</g>
+<rect x="1.5" y="1.5" width="477" height="247" rx="15" fill="none" stroke="url(#edge)" stroke-width="2.5"/>
+<path d="M28 38h14l4 5h16v20H28z" fill="none" stroke="#ff3d81" stroke-width="2"/>
+<text x="74" y="58" font-size="21" font-weight="700" fill="#e8fbff">Bot-XML-GMS</text>
+<text x="74" y="80" font-size="11" fill="#ff3d81" letter-spacing="1.5">RonaldLHR/bot-xml-gms</text>
+<text x="28" y="112" font-size="14" fill="#e8fbff" fill-opacity=".78">Downloads XML, SPED files and accounting reports</text><text x="28" y="133" font-size="14" fill="#e8fbff" fill-opacity=".78">from an ERP on its own, so nobody has to click</text><text x="28" y="154" font-size="14" fill="#e8fbff" fill-opacity=".78">through it. Layered architecture, selectors in</text><text x="28" y="175" font-size="14" fill="#e8fbff" fill-opacity=".78">YAML.</text>
+<rect x="28" y="200" width="42" height="24" rx="12" fill="#ff3d81" fill-opacity=".12" stroke="#ff3d81" stroke-opacity=".6"/><text x="49" y="216" font-size="12" fill="#ff3d81" text-anchor="middle">RPA</text><rect x="78.2" y="200" width="94" height="24" rx="12" fill="#ff3d81" fill-opacity=".12" stroke="#ff3d81" stroke-opacity=".6"/><text x="125" y="216" font-size="12" fill="#ff3d81" text-anchor="middle">Playwright</text><rect x="180.2" y="200" width="50" height="24" rx="12" fill="#ff3d81" fill-opacity=".12" stroke="#ff3d81" stroke-opacity=".6"/><text x="205" y="216" font-size="12" fill="#ff3d81" text-anchor="middle">YAML</text>
+<circle class="dot" cx="370" cy="212" r="6" fill="#3572A5"/>
+<text x="382" y="217" font-size="13" fill="#e8fbff" fill-opacity=".8">Python</text>
+</svg>

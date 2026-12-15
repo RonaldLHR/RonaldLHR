@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="A heartbeat line: still dreaming, still compiling">
+<defs>
+  <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#5cc8f2" stop-opacity="0"/><stop offset=".5" stop-color="#ff3d81"/><stop offset="1" stop-color="#5cc8f2" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>text{font-family:'Cascadia Mono','JetBrains Mono','Fira Code',Consolas,monospace}.ekg{stroke-dasharray:2600;animation:ekg 4s linear infinite}@keyframes ekg{from{stroke-dashoffset:2600}to{stroke-dashoffset:-2600}}</style>
+<polyline points="0,77 24,77 48,74 72,77 96,72 120,77 144,74 168,76 192,76 216,73 240,76 264,76 288,77 312,76 336,77 360,76 384,76 408,73 432,75 456,75 480,72 504,78 528,117 540,99 552,45 564,27 576,117 588,117 600,81 612,117 624,27 636,67 648,81 660,27 672,81 684,77 708,73 732,76 756,75 780,76 804,74 828,75 852,75 876,75 900,76 924,75 948,75 972,72 996,76 1020,75 1044,73 1068,77 1092,77 1116,75 1140,73 1164,75 1188,73" fill="none" stroke="#1f3260" stroke-width="2"/>
+<polyline class="ekg" points="0,77 24,77 48,74 72,77 96,72 120,77 144,74 168,76 192,76 216,73 240,76 264,76 288,77 312,76 336,77 360,76 384,76 408,73 432,75 456,75 480,72 504,78 528,117 540,99 552,45 564,27 576,117 588,117 600,81 612,117 624,27 636,67 648,81 660,27 672,81 684,77 708,73 732,76 756,75 780,76 804,74 828,75 852,75 876,75 900,76 924,75 948,75 972,72 996,76 1020,75 1044,73 1068,77 1092,77 1116,75 1140,73 1164,75 1188,73" fill="none" stroke="url(#ln)" stroke-width="3" filter="url(#glow)"/>
+<text x="600.0" y="140" text-anchor="middle" font-size="13" fill="#e8fbff" fill-opacity=".5" letter-spacing="3">STILL DREAMING · STILL COMPILING</text>
+</svg>
